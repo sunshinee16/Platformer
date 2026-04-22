@@ -1,3 +1,20 @@
 [gd_scene format=3 uid="uid://umf4x4alfbck"]
 
+[ext_resource type="Texture2D" uid="uid://cav3aoalxsxr1" path="res://icon.svg" id="1_hm37i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_golqe"]
+size = Vector2(127, 126)
+
 [node name="mainscene" type="Node" unique_id=1024945621]
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=1601431508]
+
+[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=646006642]
+position = Vector2(313, 317)
+texture = ExtResource("1_hm37i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1792600168]
+position = Vector2(312, 316)
+shape = SubResource("RectangleShape2D_golqe")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=816667920]
